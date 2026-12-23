@@ -1,0 +1,5 @@
+model,query,fixed,lost,both_wrong,both_right
+ResNet50,day_left,22,17,8,145
+ResNet50,night_right,45,20,62,65
+DINOv2,day_left,33,15,6,138
+DINOv2,night_right,33,9,22,128
